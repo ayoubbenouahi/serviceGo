@@ -2,7 +2,7 @@ const LANG_KEY = 'servicego_presentation_lang';
 
 const translations = {
   en: {
-    meta_title: 'ServiceGo - Project Presentation',
+    meta_title: 'ServiceGo Presentation',
     meta_description:
       'ServiceGo presentation website: mobile app, admin dashboard, and backend platform overview.',
     menu_label: 'Open menu',
@@ -68,7 +68,7 @@ const translations = {
     footer_copy: 'ServiceGo Presentation - 2026',
   },
   fr: {
-    meta_title: 'ServiceGo - Presentation du projet',
+    meta_title: 'ServiceGo Presentation - FR',
     meta_description:
       'Site de presentation ServiceGo: application mobile, dashboard admin et architecture backend.',
     menu_label: 'Ouvrir le menu',
@@ -131,7 +131,7 @@ const translations = {
     footer_copy: 'Presentation ServiceGo - 2026',
   },
   ar: {
-    meta_title: 'ServiceGo - عرض المشروع',
+    meta_title: 'عرض ServiceGo',
     meta_description:
       'موقع عرض مشروع ServiceGo: تطبيق الهاتف، لوحة الإدارة، وبنية الخلفية.',
     menu_label: 'فتح القائمة',

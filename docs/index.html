@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="pageTitle">ServiceGo Presentation</title>
+    <meta
+      id="metaDescription"
+      name="description"
+      content="ServiceGo presentation website: mobile app, admin dashboard, and backend platform overview."
+    />
+    <link rel="icon" type="image/png" href="./images/service.png" />
+    <link rel="apple-touch-icon" href="./images/service.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <img src="./images/service.png" alt="ServiceGo logo" />
+        <span>ServiceGo</span>
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="siteNav" class="site-nav">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#flow" data-i18n="nav_flow">Workflow</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-lang="ar">AR</button>
+      </div>
+    </header>
+
+    <main id="top" class="page">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Service Marketplace Platform</p>
+          <h1 data-i18n-html="hero_title_html">
+            One ecosystem for <span>clients</span>, <span>workers</span>, and <span>admins</span>.
+          </h1>
+          <p data-i18n="hero_desc">
+            ServiceGo is a full platform where clients request local services, workers manage orders in real time,
+            and admins monitor quality, verification, and operations.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary" data-i18n="hero_btn_features">Explore Features</a>
+            <a href="#flow" class="btn btn-outline" data-i18n="hero_btn_flow">See User Flow</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="panel-header">
+            <strong data-i18n="snapshot_title">Project Snapshot</strong>
+            <span class="dot"></span>
+          </div>
+          <div class="kpi-grid">
+            <article>
+              <h3 data-count="3">0</h3>
+              <p data-i18n="kpi_modules">Main modules</p>
+            </article>
+            <article>
+              <h3 data-count="20">0</h3>
+              <p data-i18n="kpi_endpoints">Core endpoints</p>
+            </article>
+            <article>
+              <h3 data-count="10">0</h3>
+              <p data-i18n="kpi_controls">Admin controls</p>
+            </article>
+            <article>
+              <h3 data-count="100">0</h3>
+              <p data-i18n="kpi_realtime">Real-time focused</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="about_eyebrow">Project Vision</p>
+          <h2 data-i18n="about_title">What ServiceGo Solves</h2>
+        </div>
+        <div class="cards three">
+          <article class="card">
+            <h3 data-i18n="about_client_title">Client side</h3>
+            <p data-i18n="about_client_desc">
+              Simple service discovery, order tracking, map support, live chat, rating, and secure account profile.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="about_worker_title">Worker side</h3>
+            <p data-i18n="about_worker_desc">
+              Service publishing, pending order actions, customer communication, pricing updates, and completion flow.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="about_admin_title">Admin side</h3>
+            <p data-i18n="about_admin_desc">
+              User management, CIN moderation, service types control, account activation, audit visibility, and
+              exports.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="features_eyebrow">Key Features</p>
+          <h2 data-i18n="features_title">Core Capabilities</h2>
+        </div>
+        <div class="feature-list">
+          <article class="feature-item">
+            <span>01</span>
+            <div>
+              <h3 data-i18n="f1_title">Auth and roles</h3>
+              <p data-i18n="f1_desc">
+                Client, worker, and admin role-based experience with protected routes and account controls.
+              </p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <span>02</span>
+            <div>
+              <h3 data-i18n="f2_title">Order lifecycle</h3>
+              <p data-i18n="f2_desc">
+                Pending - accepted - done_by_worker - completed/cancelled with business rules per state.
+              </p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <span>03</span>
+            <div>
+              <h3 data-i18n="f3_title">Real-time interactions</h3>
+              <p data-i18n="f3_desc">
+                Order chat with live updates, message notifications, and dynamic price negotiation support.
+              </p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <span>04</span>
+            <div>
+              <h3 data-i18n="f4_title">Verification and trust</h3>
+              <p data-i18n="f4_desc">
+                CIN upload, moderation history, accept/reject logic, and profile quality visibility.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="stack_eyebrow">Architecture</p>
+          <h2 data-i18n="stack_title">Tech Stack</h2>
+        </div>
+        <div class="cards three stack-cards">
+          <article class="card">
+            <h3 data-i18n="stack_app_title">Mobile App</h3>
+            <p data-i18n="stack_app_desc">React Native + Expo Router, modern UI components, map and media integrations.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="stack_admin_title">Admin Dashboard</h3>
+            <p data-i18n="stack_admin_desc">
+              Angular standalone components with filtering, pagination, moderation and analytics.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="stack_backend_title">Backend API</h3>
+            <p data-i18n="stack_backend_desc">
+              Node.js + Express + MongoDB, role middleware, service/order routes, and notifications.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="flow" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="flow_eyebrow">Platform Workflow</p>
+          <h2 data-i18n="flow_title">How a Service Request Moves</h2>
+        </div>
+        <ol class="flow">
+          <li data-i18n="flow_1">Client browses services and places an order with location and issue details.</li>
+          <li data-i18n="flow_2">Worker receives notification, reviews request, then accepts or rejects.</li>
+          <li data-i18n="flow_3">Client and worker use chat to align on task details and price.</li>
+          <li data-i18n="flow_4">Worker marks task done; client confirms completion and submits rating.</li>
+          <li data-i18n="flow_5">Admin monitors quality, user verification, and platform integrity.</li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section cta reveal">
+        <h2 data-i18n="cta_title">ServiceGo is ready for demo and iteration.</h2>
+        <p data-i18n="cta_desc">Next steps can include deployment, payment integration, and advanced analytics.</p>
+        <a href="#top" class="btn btn-primary" data-i18n="cta_btn">Back to Top</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer_copy">ServiceGo Presentation - 2026</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
